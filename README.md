@@ -94,6 +94,7 @@ uganda-climate-mortality-ml/
 
 ## 🚀 Getting Started
 
+
 ### 1. Clone & Install Dependencies
 ```bash
 git clone https://github.com
@@ -122,3 +123,16 @@ predictions = (probs >= threshold).astype(int)
 ## 📜 License
 This project is released for academic and public health research purposes.
 
+## 📈 Key Visual Results
+
+### 1. Model Performance Progression (Baseline → GEE Satellite Enrichment → Tuned)
+![Model Performance Progression](figures/04_model_progression_auc.png)
+
+### 2. Held-Out Test Evaluation (ROC Curve & Confusion Matrix at Threshold = 0.63)
+![ROC Curve and Confusion Matrix](figures/02_roc_and_confusion_matrix.png)
+
+### 3. SHAP Feature Importance & Epidemiological Drivers
+![SHAP Summary Plot](figures/01_shap_summary_plot.png)
+
+### 4. Seasonal Rainfall, Temperature & Mortality Trends in Uganda
+![Monthly Climate and Mortality Trends](figures/03_monthly_climate_mortality_trends.png)
