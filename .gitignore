@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+*.json
+*credentials*
+gee_extracted_checkpoint.csv
+uganda_points_for_gee.csv
+# Uncomment the line below if your mortality CSVs contain private data:
+# *.csv
+.DS_Store
